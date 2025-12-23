@@ -1,0 +1,11 @@
+input_path: "products-0-200000.csv"
+out_dir: "data/raw"
+batch_size: 1000
+
+workers: 10                  # avoid 429
+window_size: 60
+timeout_sec: 40
+max_retries: 6
+
+keep_raw_description: false
+checkpoint_path: null

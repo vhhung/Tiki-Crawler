@@ -1,0 +1,8 @@
+# outputs
+tiki_json/
+*.jsonl
+*.log
+__pycache__/
+*.pyc
+.venv/
+.env
